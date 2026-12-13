@@ -115,6 +115,11 @@
   - Source: https://freesound.org/people/carroll27/sounds/151920/
   - License: Creative Commons 0 (Public Domain)
 
+- Title: "Planting Sounds"
+  - Author: wobesound
+  - Source: https://freesound.org/people/wobesound/sounds/488393/
+  - License: Creative Commons 0 (Public Domain)
+
 - Title: "Sound Treasure Trove (selected sound effects)"
   - Author: Fernando del Pueyo Montesinos, Tao & Sound Creative Music Solutions
   - Source: https://taoandsound.com/

@@ -1,14 +1,14 @@
-# Tending Roots auf dem Steam Deck installieren
+# Wurzelwërk auf dem Steam Deck installieren
 
-Tending Roots läuft auf dem Steam Deck als AppImage — eingerichtet über ein einmaliges Setup-Skript, das den Namen "Tending Roots" und die Bibliotheksbilder direkt in Steam einträgt.
+Wurzelwërk läuft auf dem Steam Deck als AppImage — eingerichtet über ein einmaliges Setup-Skript, das den Namen "Wurzelwërk" und die Bibliotheksbilder direkt in Steam einträgt.
 
 ## Kurzanleitung
 
-1. `TendingRoots-<version>-SteamDeck.tar.gz` von [GitHub Releases](https://github.com/ipreuss/tending-roots/releases/latest) herunterladen
+1. `Wurzelwork-<version>-SteamDeck.tar.gz` von [GitHub Releases](https://github.com/ipreuss/wurzelwork/releases/latest) herunterladen
 2. Entpacken (Doppelklick in Dolphin oder `tar xzf ...`)
 3. Steam vollständig schliessen
 4. `./setup-steam-deck.sh` einmalig ausführen
-5. Steam neu starten → Tending Roots erscheint in der Bibliothek mit Name und Artwork
+5. Steam neu starten → Wurzelwërk erscheint in der Bibliothek mit Name und Artwork
 
 ---
 
@@ -21,22 +21,22 @@ Tending Roots läuft auf dem Steam Deck als AppImage — eingerichtet über ein 
 ### 2. Setup-Tarball herunterladen
 
 - Im Desktop Mode den **Browser** öffnen (Firefox ist vorinstalliert)
-- Zu den [Tending Roots Releases](https://github.com/ipreuss/tending-roots/releases/latest) navigieren
-- `TendingRoots-<version>-SteamDeck.tar.gz` herunterladen
+- Zu den [Wurzelwërk Releases](https://github.com/ipreuss/wurzelwork/releases/latest) navigieren
+- `Wurzelwork-<version>-SteamDeck.tar.gz` herunterladen
 - Die Datei landet standardmäßig in `~/Downloads/`
 
 ### 3. Entpacken
 
 **Option A: Per Dateimanager (Dolphin)**
 
-Rechtsklick auf die `.tar.gz`-Datei → **Archiv extrahieren** → **Extrahieren hier**. Es entsteht ein Ordner `tending-roots-steam-deck/`.
+Rechtsklick auf die `.tar.gz`-Datei → **Archiv extrahieren** → **Extrahieren hier**. Es entsteht ein Ordner `wurzelwork-steam-deck/`.
 
 **Option B: Per Terminal (Konsole)**
 
 ```bash
 cd ~/Downloads
-tar xzf TendingRoots-*-SteamDeck.tar.gz
-cd tending-roots-steam-deck
+tar xzf Wurzelwork-*-SteamDeck.tar.gz
+cd wurzelwork-steam-deck
 ```
 
 ### 4. Steam schliessen
@@ -49,33 +49,33 @@ cd tending-roots-steam-deck
 
 **Option A: Per Dateimanager (Dolphin)**
 
-1. Dolphin öffnen → zum entpackten Ordner `tending-roots-steam-deck/` navigieren
+1. Dolphin öffnen → zum entpackten Ordner `wurzelwork-steam-deck/` navigieren
 2. Rechtsklick auf `setup-steam-deck.sh` → **Ausführen** (oder Doppelklick, wenn Ausführungs-Rechte gesetzt sind)
 
 **Option B: Per Terminal (Konsole)**
 
 ```bash
-cd ~/Downloads/tending-roots-steam-deck
+cd ~/Downloads/wurzelwork-steam-deck
 ./setup-steam-deck.sh
 ```
 
 Das Skript:
-- Legt einen "Tending Roots"-Eintrag in Steam an (kein manuelles "Nicht-Steam-Spiel hinzufügen" nötig)
+- Legt einen "Wurzelwërk"-Eintrag in Steam an (kein manuelles "Nicht-Steam-Spiel hinzufügen" nötig)
 - Kopiert Capsule- und Header-Artwork in Steams Bibliotheks-Ordner
 - Installiert eine `.desktop`-Verknüpfung
 
-Zum Abschluss erscheint: *"Fertig. Starte Steam neu, damit Tending Roots in der Bibliothek erscheint."*
+Zum Abschluss erscheint: *"Fertig. Starte Steam neu, damit `Wurzelwërk` in der Bibliothek erscheint."*
 
 ### 5b. Option B — Manueller Weg (Fallback, falls Setup-Skript fehlschlägt)
 
 Sollte das Skript aus irgendeinem Grund nicht laufen, kann das Spiel weiterhin manuell als Nicht-Steam-Spiel hinzugefügt werden:
 
-1. `TendingRoots.AppImage` aus dem entpackten Ordner ausführbar machen: `chmod +x TendingRoots.AppImage`
+1. `Wurzelwork.AppImage` aus dem entpackten Ordner ausführbar machen: `chmod +x Wurzelwork.AppImage`
 2. **Steam** im Desktop Mode öffnen
 3. Menü: **Spiele** → **Ein Nicht-Steam-Spiel meiner Bibliothek hinzufügen...**
 4. Auf **Durchsuchen...** klicken
 5. Unten rechts den Dateifilter von "Desktop-Dateien" auf **Alle Dateien** umstellen
-6. Zum entpackten Ordner navigieren und `TendingRoots.AppImage` auswählen
+6. Zum entpackten Ordner navigieren und `Wurzelwork.AppImage` auswählen
 7. **Öffnen** → **Ausgewählte Programme hinzufügen**
 
 Bei dieser Variante fehlen Name und Bibliotheksbilder — sie können manuell über den Bibliotheks-Eintrag (Rechtsklick → **Eigenschaften**) gesetzt werden.
@@ -83,7 +83,7 @@ Bei dieser Variante fehlen Name und Bibliotheksbilder — sie können manuell ü
 ### 6. Zurück zum Gaming Mode
 
 - Doppelklick auf **Return to Gaming Mode** auf dem Desktop
-- Tending Roots erscheint jetzt in der Bibliothek mit Name und Artwork
+- Wurzelwërk erscheint jetzt in der Bibliothek mit Name und Artwork
 
 ---
 
@@ -93,13 +93,13 @@ Bei dieser Variante fehlen Name und Bibliotheksbilder — sie können manuell ü
 
 ```bash
 mkdir -p ~/Games
-mv ~/Downloads/tending-roots-steam-deck ~/Games/
+mv ~/Downloads/wurzelwork-steam-deck ~/Games/
 ```
 
 **Skript erneut ausführen, um den Eintrag zu aktualisieren** — das Skript erkennt den geänderten Pfad automatisch und aktualisiert den bestehenden Bibliotheks-Eintrag ohne Duplikat:
 
 ```bash
-cd ~/Games/tending-roots-steam-deck
+cd ~/Games/wurzelwork-steam-deck
 ./setup-steam-deck.sh
 ```
 
@@ -107,7 +107,7 @@ cd ~/Games/tending-roots-steam-deck
 
 ## Controller-Steuerung
 
-Tending Roots unterstützt native Controller-Steuerung — das Spiel erkennt automatisch, wenn ein Gamepad verwendet wird. Auf dem Steam Deck funktioniert die Steuerung direkt ohne weitere Konfiguration.
+Wurzelwërk unterstützt native Controller-Steuerung — das Spiel erkennt automatisch, wenn ein Gamepad verwendet wird. Auf dem Steam Deck funktioniert die Steuerung direkt ohne weitere Konfiguration.
 
 **Native Controller-Belegung:**
 
@@ -124,7 +124,7 @@ Alternativ funktionieren auch **Touchscreen** (direkte Tile-Auswahl) und **recht
 
 Falls eine eigene Belegung gewünscht wird:
 
-1. Im Gaming Mode → Tending Roots auswählen
+1. Im Gaming Mode → Wurzelwërk auswählen
 2. **Controller-Symbol** (rechts) → **Layout bearbeiten**
 3. Layout nach Wunsch anpassen
 
@@ -132,7 +132,7 @@ Falls eine eigene Belegung gewünscht wird:
 
 ## Update auf neue Version
 
-1. Neuen `TendingRoots-<version>-SteamDeck.tar.gz` von den [Releases](https://github.com/ipreuss/tending-roots/releases/latest) herunterladen
+1. Neuen `Wurzelwork-<version>-SteamDeck.tar.gz` von den [Releases](https://github.com/ipreuss/wurzelwork/releases/latest) herunterladen
 2. Entpacken über den alten Ordner (oder daneben)
 3. `./setup-steam-deck.sh` erneut ausführen — der Eintrag wird in-place aktualisiert, Bibliotheks-Artwork ebenfalls
 4. Steam neu starten
@@ -152,7 +152,7 @@ chmod +x setup-steam-deck.sh
 Ältere SteamOS-Versionen haben eventuell kein FUSE installiert. Workaround:
 
 ```bash
-./TendingRoots.AppImage --appimage-extract-and-run
+./Wurzelwork.AppImage --appimage-extract-and-run
 ```
 
 Oder FUSE nachinstallieren (benötigt `passwd` für den deck-User):
