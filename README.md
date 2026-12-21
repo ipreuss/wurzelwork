@@ -3,7 +3,7 @@
 **English** · [Deutsch](README.de.md)
 
 <!-- tagline -->
-*This world doesn't come with care instructions. A cozy Match-3 RPG about tending a world and its people.*
+*This world doesn't come with care instructions. A story-driven match-3 adventure about tending a world and getting to know its people.*
 
 ## Download
 

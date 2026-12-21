@@ -2,7 +2,8 @@
 
 [English](README.md) · **Deutsch**
 
-*Zwischenmenschliches und anderes Grünzeug. Ein gemütliches Match-3-RPG über eine Welt, ihre Menschen und ihr Gleichgewicht.*
+<!-- tagline -->
+*Zwischenmenschliches und anderes Grünzeug. In diesem Match-3-Abenteuer kümmerst du dich um eine Welt und lernst die Menschen kennen, die dort leben.*
 
 ## Download
 
